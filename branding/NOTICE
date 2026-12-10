@@ -1,0 +1,15 @@
+Branding skill (Persian/English, Iran/Global)
+Adapted 2026-12-10 after deep review, on Mehdi Nikzad's approval of the
+design document ~/workspace/your_files/branding-skill-design-fa.md.
+
+Upstream sources (all MIT):
+- cofoundy/brand-skills — https://github.com/cofoundy/brand-skills
+  Copyright (c) 2026 Cofoundy SAC. Pipeline structure, metaphor-driven
+  naming, prior-art gate, brand package concept.
+  - naming adapted upstream from glacierphonk/naming
+    https://github.com/glacierphonk/naming — Copyright (c) 2026 GlacierPhonk
+  - brand-* skills adapted upstream from arnabbagxd/Brand-building-skills
+    https://github.com/arnabbagxd/Brand-building-skills
+    Copyright (c) 2026 Arnab Bag. Seven name tests and evaluate mode.
+- fatihaydost/brand-identity-skill — measurement-gate idea only; no code or
+  text copied.

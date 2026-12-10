@@ -1,0 +1,5 @@
+name: "modern-web-guidance"
+title: "Modern Web Guidance"
+description: "Search tool for modern web development best practices (GoogleChrome/modern-web-guidance, pinned CLI v1.0.4, TRIAL install 2026-12-10). Use before implementing or updating HTML/CSS or client-side JS — dialogs/popovers, tables, forms, dark mode, container queries, view transitions, accessibility, CWV performance, image optimization, sanitization, passkeys, web components — so the agent looks up current platform guidance instead of writing obsolete patterns from training memory. Do not use for backend, infra, CI/CD, Docker, Git, or trivial edits."
+category: "Work and knowledge"
+include_in_prompt: true
