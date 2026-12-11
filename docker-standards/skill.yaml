@@ -1,0 +1,5 @@
+name: "docker-standards"
+title: "Docker Standards"
+description: "Authoring, reviewing, and hardening Dockerfiles, Compose files, and container runtimes. Use when writing, editing, reviewing, or debugging any Dockerfile, docker-compose.yml, container image, or container resource/security issue."
+category: "Work and knowledge"
+include_in_prompt: true

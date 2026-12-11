@@ -1,0 +1,5 @@
+name: "incident-and-rollback"
+title: "Incident Response & Rollback"
+description: "Calm, evidence-first incident response and safe recovery without blind guesswork. Use for an active service outage, broken production/live deployment, severe crash loop, suspected data/config corruption, or /incident."
+category: "Work and knowledge"
+include_in_prompt: true

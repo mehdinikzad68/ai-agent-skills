@@ -1,0 +1,5 @@
+name: "linux-wsl-troubleshooting"
+title: "Linux & WSL Troubleshooting"
+description: "Structured, read-only-first diagnostics across Linux servers, Muse VM, and Windows 11 / WSL (Ubuntu-26.04). Use when diagnosing slowdowns, service crashes, port/DNS/network/Tailscale issues, disk/RAM saturation, or systemd/tmux/WSL errors on Linux hosts or the Windows/WSL laptop."
+category: "Work and knowledge"
+include_in_prompt: true

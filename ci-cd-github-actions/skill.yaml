@@ -1,0 +1,5 @@
+name: "ci-cd-github-actions"
+title: "CI/CD & GitHub Actions"
+description: "Designing, auditing, and troubleshooting CI/CD pipelines, primarily GitHub Actions and gh release flows. Use when creating, reviewing, or fixing GitHub Actions workflows, build/test pipelines, or automated release/publish flows."
+category: "Work and knowledge"
+include_in_prompt: true
