@@ -1,0 +1,5 @@
+name: "ansible-configuration"
+title: "Ansible Configuration Management"
+description: "Server configuration with Ansible: idempotent playbooks and roles, check-diff before production change, vaulted secrets, pinned collections, and rollback. Use when writing or running Ansible playbooks or deciding on configuration management."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "nginx-reverse-proxy-tls"
+title: "Nginx Reverse Proxy & TLS"
+description: "Nginx, Traefik, or Caddy as reverse proxy and TLS terminator: certificate renewal, security headers, rate limiting, private upstreams, safe reload, and rollback. Use when configuring a reverse proxy, HTTPS, or public routing for an application."
+category: "Work and knowledge"
+include_in_prompt: true

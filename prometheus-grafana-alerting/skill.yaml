@@ -1,0 +1,5 @@
+name: "prometheus-grafana-alerting"
+title: "Prometheus, Grafana & Alerting"
+description: "Metrics, dashboards, SLOs, and alerting with Prometheus, Grafana, and Alertmanager: symptom-based paging, burn rates, cardinality guards, and runbook-linked alerts. Use when setting up monitoring, dashboards, or alerts for a service."
+category: "Work and knowledge"
+include_in_prompt: true

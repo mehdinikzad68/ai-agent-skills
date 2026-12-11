@@ -1,0 +1,5 @@
+name: "kubernetes-helm"
+title: "Kubernetes & Helm"
+description: "Deciding on and operating Kubernetes and Helm, including when not to adopt them yet, k3s and managed options, workload baselines, RBAC least privilege, and rollback. Use for Kubernetes, Helm charts, cluster, or container orchestration questions."
+category: "Work and knowledge"
+include_in_prompt: true

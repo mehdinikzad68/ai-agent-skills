@@ -1,0 +1,5 @@
+name: "server-hardening"
+title: "Linux Server Hardening"
+description: "Hardening a Linux server or VPS: SSH key-only access, default-deny firewall, users and sudo, patch discipline, and external verification. Use when preparing a server for production or auditing its exposure."
+category: "Work and knowledge"
+include_in_prompt: true

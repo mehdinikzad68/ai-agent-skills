@@ -1,0 +1,5 @@
+name: "backup-disaster-recovery"
+title: "Backup & Disaster Recovery"
+description: "Whole-system backup and disaster recovery: RPO and RTO targets, 3-2-1 copies, encrypted versioned backups, timed restore drills, and host or provider loss checklists. Use when designing backups or recovery for a system."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "performance-load-testing"
+title: "Performance & Load Testing"
+description: "Load, stress, spike, and soak testing with k6: realistic scenarios, thresholds tied to SLO, gradual ramps, server-side correlation, and capacity verdicts. Use when load testing a service or deciding whether it can handle expected traffic."
+category: "Work and knowledge"
+include_in_prompt: true

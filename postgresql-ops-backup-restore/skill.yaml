@@ -1,0 +1,5 @@
+name: "postgresql-ops-backup-restore"
+title: "PostgreSQL Operations, Backup & Restore"
+description: "Operating PostgreSQL in production: roles and least privilege, backup types by RPO, restore verification into a scratch instance, PITR, upgrades, and evidence-based tuning. Use when administering, backing up, restoring, or tuning a PostgreSQL database."
+category: "Work and knowledge"
+include_in_prompt: true

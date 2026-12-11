@@ -1,0 +1,5 @@
+name: "cloud-platform-finops"
+title: "Cloud Platform Selection & FinOps"
+description: "Selecting and costing hosting platforms: VPS, cloud VM, managed platforms, serverless, or self-hosted, with provider-verified pricing, total cost, billing guardrails, and exit plans. Use when choosing where a project runs or reviewing cloud spend."
+category: "Work and knowledge"
+include_in_prompt: true

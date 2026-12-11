@@ -1,0 +1,5 @@
+name: "data-services-ops"
+title: "Data Services Operations"
+description: "Operating Redis cache, job queues such as Celery, and S3-compatible object storage such as MinIO: persistence decisions, idempotent jobs, capacity guards, and private-by-default access. Use when running or deciding on cache, queue, or object storage services."
+category: "Work and knowledge"
+include_in_prompt: true

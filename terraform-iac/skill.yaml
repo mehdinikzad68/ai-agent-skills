@@ -1,0 +1,5 @@
+name: "terraform-iac"
+title: "Terraform & Infrastructure as Code"
+description: "Infrastructure as code with Terraform or OpenTofu: adoption criteria, remote locked state, plan review for creates replaces and destroys, pinned providers, and apply gates. Use when writing, reviewing, or applying Terraform or deciding on IaC."
+category: "Work and knowledge"
+include_in_prompt: true

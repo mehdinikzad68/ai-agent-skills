@@ -1,0 +1,5 @@
+name: "devops-architecture-decisions"
+title: "DevOps Architecture Decisions"
+description: "Choosing deployment and platform architecture for current and future projects: modular monolith vs microservices, Docker Compose vs Kubernetes, self-hosted vs managed, with adoption triggers, cost and complexity scoring, and ADR recording. Use when deciding how a project should be deployed, scaled, or split."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "secrets-management"
+title: "Secrets Management"
+description: "Storing, injecting, rotating, and revoking secrets with env files, SOPS, HashiCorp Vault, or cloud KMS, matched to scale with least privilege and break-glass procedure. Use when deciding where secrets live or rotating credentials."
+category: "Work and knowledge"
+include_in_prompt: true

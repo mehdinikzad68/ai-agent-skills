@@ -1,0 +1,5 @@
+name: "gitops-release-strategy"
+title: "GitOps & Release Strategy"
+description: "Release and deployment strategy: GitOps with ArgoCD or Flux, rolling blue-green and canary deploys, feature flags, production readiness gates, and live release verification. Use when planning how a release reaches production or choosing a deployment strategy."
+category: "Work and knowledge"
+include_in_prompt: true
