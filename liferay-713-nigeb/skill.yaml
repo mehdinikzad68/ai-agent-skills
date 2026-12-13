@@ -1,0 +1,5 @@
+name: "liferay-713-nigeb"
+title: "Liferay 7.1.3 + 7.4.3 — NIGEB Portal"
+description: "Work on the NIGEB website in Liferay Portal 7.1.3 CE GA4 and 7.4.3.132 GA132: admin/site maps, widgets & portlets, API & services, DDM structures and Faculty profiles (ADT/FTL), SPA/Senna.js standards, roles & permissions, LDAP/SSO, deployment, Gogo Shell/OSGi debugging, known issues, and the anti-hallucination discrepancies file that says what does NOT exist in each version. Every version-sensitive claim is version-tagged ([7.1.3], [7.4.3], [both]); differences between the versions live in references/I-LIFERAY-743-DELTA.md. Use when Mehdi asks about Liferay, the NIGEB portal, a portlet/widget/DDM/ADT, invokes /liferay, or says «لایفری» / «پورتال نیگب». Knowledge base ships in references/ and must be checked before answering or writing code. Not for DXP or other Liferay versions or other CMSs."
+category: "Work and knowledge"
+include_in_prompt: true
