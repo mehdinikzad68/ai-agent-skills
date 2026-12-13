@@ -1,0 +1,21 @@
+name: canonical_source_audit
+title: Canonical Source Audit
+description: Audit a project against its founding, roadmap, charter and decision sources so every approved phase or section is accounted for before conclusions are presented.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:a794be7e-849a-4ab6-9539-886113046f99
+  - message:assistant-msg-01a25f67-e3d2-7438-a52f-ed47b9c0a215
+  - message:assistant-msg-01a26093-1637-789e-a1db-150479293079
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next project, roadmap or architecture audit accounts for every canonical phase or section by original label and count, explicitly names reserved and not approved items, and needs no user correction for an omitted canonical item.
+    window_days: 14
+  needs_review: false
+  rationale: The evidence shows the same completeness mechanism failing more than once. A founding roadmap phase was omitted twice, including the reserved Phase N material identified in message:a794be7e-849a-4ab6-9539-886113046f99 and message:assistant-msg-01a25f67-e3d2-7438-a52f-ed47b9c0a215. A later architecture-document check also had to qualify absence findings because Persian terminal extraction was garbled in message:assistant-msg-01a26093-1637-789e-a1db-150479293079. Existing search results cover blog fact checking, decision records and general documents, but no skill requires enumerating the canonical set, preserving counts and labels, separating reserved or unapproved items, and proving extraction quality before claiming absence. This skill adds that missing pre-audit checklist without changing the two managed skills still inside their measurement windows.
+  review_after: 2026-12-24T15:38:20.224392+00:00
+  reviewed_at: 2026-12-10T15:38:20.224392+00:00
+  run_id: sirun_28a5117ec3714bf09b545f95f6ee45e7

@@ -1,0 +1,20 @@
+name: pinned_model_preflight
+title: Preflight a Pinned Model Before a Costly Attempt
+description: Test the exact pinned model seat on both API paths and read the actually served model from the gateway log before you start a costly attempt.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - job-d5f5f11d14f3
+  - PR126
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next costly attempt with a pinned model seat gets a small dual-path preflight test before it starts, and no attempt is consumed by a quota or 403 failure that the preflight would have caught.
+    window_days: 14
+  rationale: Mission 5 attempt 5 failed in 29 seconds with a DeepSeek AgentRouter 403 insufficient quota error and zero tokens, after the five-attempt cap was reached, while attempt 4 had already burned 44887 tokens with no plan.json. Only after the user challenged seat pinning did a HAL-2.0 test pass both paths in about 4 seconds with about 300 tokens, and the user then agreed a temporary HAL seat at 15:03:32Z. A small preflight of the exact pinned model on both paths, with the actually served model read from the gateway log, would have caught the quota failure before it consumed the last attempt. The existing omniroute_provider_audit skill covers provider onboarding and combos, not pre-attempt seat checks, and live_state_verification covers completion claims, not readiness; a catalog search confirmed no existing skill covers this. The rendered-surface and claimed-consultation gaps were checked against live_state_verification and canonical_source_audit and left unproposed because the existing live-read and evidence rules already cover them, and the Approve-versus-Merge confusion was a single-incident UI mix-up with too thin evidence for a skill.
+  review_after: 2026-12-26T15:31:50.805156+00:00
+  reviewed_at: 2026-12-12T15:31:50.805156+00:00
+  needs_review: false
+  run_id: sirun_99a7c098913341638c97e28b611609c0
