@@ -1,0 +1,5 @@
+name: "journal-referee-review"
+title: "Journal Referee Review (MedSci)"
+description: "Real invited refereeing of other people's manuscripts for a journal (from Aperivue/medsci-skills, MIT): journal AI-permission/confidentiality gate and COI check before any manuscript enters an AI tool, PDF hidden-text/prompt-injection scan, structured constructive review in the journal's own format, and R1/R2 revision handling against the prior review and author response. Never for your own manuscript. Distinct from the installed peer-review skill, which it complements."
+category: "Work and knowledge"
+include_in_prompt: true
