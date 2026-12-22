@@ -1,0 +1,5 @@
+name: graphify
+title: Graphify
+description: Build and explore source-grounded knowledge graphs from repositories and document collections. Use for architecture maps, cross-file relationships, or questions about an existing Graphify graph. Not for ordinary code edits, runtime tracing, or a decorative graph without source evidence.
+category: Work and knowledge
+include_in_prompt: true

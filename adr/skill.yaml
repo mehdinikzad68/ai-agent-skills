@@ -1,0 +1,5 @@
+name: "adr"
+title: "Architecture Decision Records"
+description: "Write and maintain Architecture Decision Records (ADRs): short immutable dated records of significant technical decisions — context with evidence, options considered, the decision, and consequences — stored in docs/adr with an index, superseded never edited. Use when making or reversing an architecture, technology, provider, data-model, API-contract or security decision, when a rejected option must not be re-proposed, or when setting up decision documentation for a project."
+category: "Work and knowledge"
+include_in_prompt: true

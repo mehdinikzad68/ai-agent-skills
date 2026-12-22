@@ -1,0 +1,5 @@
+name: "nobitex-trading-platform"
+title: "Nobitex AI Trading Platform — Build & Evaluation Discipline"
+description: "Build, review and evaluate Mehdi's Nobitex AI trading platform (repo nobitex-trading-platform): the four architecture laws, the strategy validation passport protocol (walk-forward, holdout, neighbor stability, no-look-ahead), the risk-gate rules and kill switch, session-aware data integrity, the verified Nobitex margin facts (commitment ratio, liquidation 1.1/1.03, fees, API limits), the pre-live Go/No-Go blocker checklist, and the archive failure patterns that must never recur. Use whenever working on the trading platform, its recorder/paper engine/strategy/risk gate/supervisor/execution modules, a strategy or backtest evaluation, or when Mehdi invokes /trade or says «پلتفرم ترید» / «نوبیتکس». Not financial advice and never authorises live trading by itself."
+category: "Work and knowledge"
+include_in_prompt: true

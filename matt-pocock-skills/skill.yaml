@@ -1,0 +1,5 @@
+name: "matt-pocock-skills"
+title: "Matt Pocock Skills — Grill Me / Grilling"
+description: "Grill the user relentlessly about a plan, decision, or idea until a shared understanding is reached: design-tree interview in numbered rounds, each question with a recommended answer. Use when the user wants to stress-test their thinking before any work starts, says /grill-me or /grilling, or uses any 'grill' trigger phrase. grill-me is the user-invoked, stateless entry point (writes no files); grilling is the interview engine underneath. Do not use for work that is already decided, or for questions that can only be settled by building something."
+category: "Work and knowledge"
+include_in_prompt: true

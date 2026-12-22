@@ -1,0 +1,5 @@
+name: php2shell-exposure-check
+title: PHP2Shell Exposure Check
+description: Assess PHP2Shell exposure (CVE-2026-109618 and CVE-2026-109619) across authorized domains, subdomains, live deployments, and GitHub repositories. Use for requests to check whether a site or codebase is vulnerable. Not for exploitation, internet-wide scanning, or a general PHP code audit.
+category: Work and knowledge
+include_in_prompt: true

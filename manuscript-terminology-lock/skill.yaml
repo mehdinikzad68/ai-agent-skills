@@ -1,0 +1,5 @@
+name: "manuscript-terminology-lock"
+title: "Manuscript Terminology Lock & Humanizer"
+description: "Humanize and polish a scientific manuscript section by section under a Terminology Lock File (TLF): locked terms, exact metrics that must never be rounded or changed, section-specific voice and rhythm rules for Abstract/Introduction/Methods/Results/Discussion, a worked before/after method, and journal-ready AI-use disclosure statements. Ships with the SpectraMiner/SpectReplica TLF as its reference instance. Use when Mehdi asks to humanize/polish/rewrite a manuscript or article section, invokes /humanize-paper or /tlf, or says «مقاله را انسانی کن» / «بخش مقاله را بازنویسی کن». Complements humanizer (general prose) and scientific-writing; not for refereeing other people's manuscripts (peer-review / journal-referee-review)."
+category: "Research"
+include_in_prompt: true

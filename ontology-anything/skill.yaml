@@ -1,0 +1,5 @@
+name: ontology-anything
+title: Ontology Anything
+description: Turn files and folders into a verified, schema-grounded ontology with exact provenance using the stateless Rust engine (offline for code). Use for verified knowledge ingestion with provenance and as a retrieval index for the brain alongside FTS5. Not for live-memory writes, prose/media extraction without a model decision, or graph storage and querying.
+category: Work and knowledge
+include_in_prompt: true

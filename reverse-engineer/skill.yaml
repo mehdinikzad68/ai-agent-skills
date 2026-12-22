@@ -1,0 +1,5 @@
+name: reverse-engineer
+title: Reverse Engineer
+description: Reverse-engineer authorized applications, shipped binaries, JavaScript bundles, and browser behavior using upstream REA. Use for feature recovery, interoperability, or building a tested reconstruction. Not for ordinary source-repository analysis or screenshot-only styling.
+category: Work and knowledge
+include_in_prompt: true

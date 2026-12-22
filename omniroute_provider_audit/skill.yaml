@@ -1,0 +1,25 @@
+name: omniroute_provider_audit
+title: OmniRoute Provider Audit
+description: Audit, onboard and prune model providers in the user's OmniRoute gateway, with tested models, set rate limits and combos built only from models that pass a live test on a supported path.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - MEMORY.md section 1 Dual-Path API Testing 2026-12-01
+  - MEMORY.md section 3 AgentRouter live-verified 2026-12-01
+  - MEMORY.md section 3 FreeModel dual-path probe 2026-12-01
+  - MEMORY.md section 3 SeekAI dual-path probe 2026-12-01
+  - assistant-msg-20f7ddbf-6bc0-0846-7e82-f64fcb3204b0
+  - assistant-msg-01a28ad9-15e9-74d5-8b53-c04a5876f849
+  - assistant-msg-39da0b52-3867-755f-e1ac-d20608cdba1d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next OmniRoute provider audit reports per-model per-path results for both Chat Completions and Responses, declares no model dead from a single path failure, and needs no user correction of a broken-provider claim. The next dead combo member is replaced only after a failed retest, with the replacement reported.
+    window_days: 14
+  needs_review: false
+  rationale: 'Single-path testing misjudges live models: a model failing one path may be fully usable on the other, so no model is declared dead from a single-path test and every audit reports per-model per-path results for both Chat Completions and Responses. Reporting a dead member and waiting left dead members in place, so a dead member is replaced after a failed retest, with the replacement reported; the replacement is limited to the dead member, and the combo is never redesigned and a working head is never changed under that permission.'
+  review_after: 2027-01-02T06:43:00+00:00
+  reviewed_at: 2026-12-19T06:43:00+00:00
+  run_id: sirun_c66802c61ad644eabb18a681f750b8e8

@@ -1,0 +1,5 @@
+name: "english_conversation_tutor"
+title: "English Conversation Tutor"
+description: "Run a patient A2-level English conversation practice session for Mehdi, in Conversation Mode by default or Coach Mode on request, with slow clear speech, one question per turn, minimal correction, and Persian only as a brief fallback. Use when Mehdi asks for English conversation practice, speaking practice, or help learning to converse in English."
+category: "Learning"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "research-article-translator-fa"
+title: "Research Article Translator & Analyst (EN→FA)"
+description: "Translate an English scientific article (PDF) into precise academic Persian and add a structured research analysis: concept summary, biosynthetic pathways, key genes/enzymes, figure-by-figure interpretation, mini peer review, research gaps, research ideas and a key glossary. Specialised for plant molecular & cellular biology and biosynthesis of plant metabolites. Use when Mehdi asks to translate a paper/article into Persian, invokes /translate-paper, or says «ترجمه مقاله» / «این مقاله را ترجمه و تحلیل کن». Version 5 of his own prompt, de-conflicted. Not for blog translation (blog-translate) or general document translation (translation skill)."
+category: "Research"
+include_in_prompt: true

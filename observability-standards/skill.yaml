@@ -1,0 +1,5 @@
+name: "observability-standards"
+title: "Observability Standards"
+description: "Logging, event and metrics standards for systems run by AI executors and autonomous agents: structured logs with correlation IDs, decisions recorded as auditable events with their deciding principal and evidence, closed failure taxonomies, honest cost actuals (or an explicit unavailable), a hard never-log list for secrets and personal data, and health counters. Use when designing or reviewing logging, event streams, audit trails, cost ledgers, dashboards or debugging readiness in any service, agent system or backend."
+category: "Work and knowledge"
+include_in_prompt: true

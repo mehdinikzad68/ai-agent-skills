@@ -1,0 +1,27 @@
+name: live_state_verification
+title: Verify Live State Before Claiming Completion
+description: Verify live state, identifiers and file bytes before you claim a task is done, installed, built or applied.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a26ff2
+  - assistant-msg-01a26ff5
+  - assistant-msg-01a26ff7
+  - assistant-msg-01a27af9-db05-7731-af71-2c3cc35e5893
+  - assistant-msg-01a27af9-5803-7800-a0b4-b5cf86657a4d
+  - MEMORY.md 2026-12-15 OpenCode 1.19.6 broken pipe claim
+  - assistant-msg-01a299c1-dae9-7eb3-bdf8-c5cabfdad285
+  - assistant-msg-01a299ff-585d-7994-80f5-5eb07a20c32b
+  - assistant-msg-8e626ae7-edf7-5073-8634-af65cfb0f337
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next total reported after new input arrives is recomputed from its named components and needs no user correction, and the next report after a timeout or broken pipe re-checks live state before declaring failure, and the next direct order to re-check something whose earlier answer was removed runs as a fresh live check, or names the blocker and the checks that will run once it clears, instead of declining on the removed answer.
+    window_days: 14
+  needs_review: false
+  rationale: 'Totals drift when a reused total silently carries a superseded component, so every total is recomputed from its named components on each report. A transport interruption says nothing about the work it interrupted, so it is treated as unknown until live state is re-read, never as failure. A removed answer is equally empty: it bars re-using that answer, not running the fresh check the user just ordered, so the check runs, or its blocker and the checks that will follow are named instead of declining.'
+  review_after: 2026-12-30T02:43:00+00:00
+  reviewed_at: 2026-12-16T02:43:00+00:00
+  run_id: sirun_1797404413264

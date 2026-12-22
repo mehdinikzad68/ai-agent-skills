@@ -1,0 +1,5 @@
+name: "prompt-architect-auditor"
+title: "Prompt Architect & Auditor"
+description: "Design, audit, score and repair professional system prompts and AI agent instructions. Use when Mehdi asks to write a new prompt, review/audit/red-team a prompt, score a prompt, improve a Gem/Space/agent system prompt, or invokes /prompt, /audit-prompt or «پرامپت بساز» / «پرامپت را بررسی کن». Merges his Prompt-Engineer workflow (research, design, 7 test cases, archive) with the Super Prompt Auditor v7.1 scoring knowledge base and automatic domain detection from his My-idea design. Not for reviewing code (that is requesting-code-review / governed-vibe-coding) or manuscripts (peer-review)."
+category: "Work and knowledge"
+include_in_prompt: true

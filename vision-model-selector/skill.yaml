@@ -1,0 +1,9 @@
+name: vision-model-selector
+title: Vision Model Selector
+description: انتخاب مدل زبانی مناسب برای یک کار مشخص بر اساس واکشی زندهٔ بنچمارک‌ها، قیمت و سرعت؛ فقط مشورتی است، هرگز مدل را خودکار تعویض نمی‌کند و هر پیشنهاد پیش از کار پرهزینه با pinned_model_preflight زنده راستی‌آزمایی می‌شود.
+category: Work and knowledge
+include_in_prompt: false
+version: 0.1.0
+status: installed — TRIAL 2026-12-14 (promote or remove after real use)
+origin: Clean-room adaptation of the method described in the public Select LLM Model skill (korchasa/select-llm-model). No upstream code, script, or file was copied or executed; only the published method was read through the browser and re-implemented for Vision's browser tools.
+license_note: This draft is original text written for Vision. It does not contain upstream code.

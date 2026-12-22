@@ -1,0 +1,5 @@
+name: "project-scaffolding"
+title: "Project Scaffolding & Structure Standards"
+description: "Standard structure and bootstrap procedure for new software projects: senior-shaped repository layout, AGENTS.md as the single agent source of truth, README quickstart that must run from a fresh clone, docs/adr from day one, and guardrails as code (formatter, linter, type checks, secret scanning in pre-commit and CI). Use when starting a new project or repository, structuring or reorganising a codebase, setting up CI/pre-commit, or auditing an existing repo's structure against the standard."
+category: "Work and knowledge"
+include_in_prompt: true

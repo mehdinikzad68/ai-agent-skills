@@ -1,0 +1,34 @@
+name: youtube_video_review
+title: Review YouTube Videos for the User's Projects
+description: Review YouTube videos and channels the user sends, identify each one through the live browser, and score it against the user's verified system and projects.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-01a27071-d6c7-7876-8930-5d7c0719f433
+  - assistant-msg-7e48b9eb-eb81-6d88-e7c9-a378040590cc
+  - assistant-msg-01a270c2-8eb1-7887-b9d2-e40ae99dea37
+  - assistant-msg-88ce706e-972f-5f89-bc44-fff342572902
+  - message:52c76a1e-4564-4a4c-9170-0feecb313117
+  - assistant-msg-ded738a2-fe59-b733-2dc8-12b76c7e3348
+  - assistant-msg-30a9fc43-36bf-595b-4f8f-c59cf9427359
+  - assistant-msg-bce323ce-509a-dd6a-25ae-e48155e1eadd
+  - assistant-msg-65420b99-851e-2b1e-c46b-62af95a525a5
+  - assistant-msg-b8d222d7-c1e0-f098-bea5-9aba3316d907
+  - assistant-msg-3b12cb64-fb13-8684-1755-321c7a9974b4
+  - assistant-msg-3e3cd30a-0acc-0db7-2666-726f5f1b8fbe
+  - assistant-msg-bd2f9f99-7c73-189c-79ee-b8c19ce3ea4f
+  - assistant-msg-17a718ee-1398-8dd8-5130-f26b01b69ed7
+  - assistant-msg-629f8489-1f96-a162-5424-ea13d3edd401
+  - assistant-msg-b4d3ab06-0d09-0bc1-db9e-f39eaf14ccbf
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next YouTube video review identifies videos through the live browser route without repeated direct-read 429 failures, takes each title from its watch page rather than a channel tab list, labels unidentified videos as unidentified rather than rejected, and needs no user correction for an invented title or a repeated direct-read attempt.
+    window_days: 14
+  needs_review: false
+  rationale: 'Direct text reads of YouTube watch pages fail with HTTP 429 from the cloud IP, while the live browser on the user''s device identifies the videos. A subagent cannot run the live browser and falls back to text reads instead, so identification must be run by the agent itself. No existing skill covers reviewing YouTube videos: the video skill is about creating videos, and blog-repurpose and ig-repurpose are about turning a finished asset into other formats.'
+  review_after: 2027-01-02T06:43:00+00:00
+  reviewed_at: 2026-12-19T06:43:00+00:00
+  run_id: sirun_1797404413264

@@ -1,0 +1,5 @@
+name: "weak-model-orchestration"
+title: "Weak-Model Project Orchestration"
+description: "Run a software or research project with a weak/fast AI model or a mixed team of AI tools without losing control: session files (AGENTS/CONTEXT/TASKS/plan/progress), one-file-at-a-time scope gates, systematic Human-in-the-Loop stop points, and a damage-control recovery workflow when the model breaks something. Use when Mehdi sets up or runs a project with Cursor/a weak model, asks how to manage an AI team, invokes /weak-model, or says «مدیریت پروژه با مدل ضعیف» / «ورک‌فلو پروژه». Complements governed-vibe-coding (which governs strong-model engineering discipline) and writing-plans; not for single-step coding tasks."
+category: "Work and knowledge"
+include_in_prompt: true
