@@ -1,0 +1,5 @@
+name: "senior-mobile-dev"
+title: "Senior Mobile Development"
+description: "Senior-level native Android engineering with Kotlin and Jetpack Compose, layered on governed-vibe-coding: platform and lifecycle discipline, coroutines/Flow rules, Google's official architecture with MVVM/UDF defaults, offline-first data with Room, Compose performance and bilingual/RTL quality gates, mobile testing pyramid with screenshot tests, Android vitals performance budgets, permission and Play-policy audits, secure storage via Keystore, staged release discipline, OEM battery survival, and native-vs-Flutter/KMP judgement including AI features on mobile. Trigger this skill whenever designing, building, debugging, reviewing or releasing Android/mobile apps."
+category: "Work and knowledge"
+include_in_prompt: true
